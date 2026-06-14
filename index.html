@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Operation: MAMA</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;text-align:center}
+.card{background:#161b22;padding:35px;border-radius:18px;width:90%;max-width:800px;box-shadow:0 0 25px rgba(255,255,255,.08)}
+button{padding:12px 22px;margin:10px;border:none;border-radius:10px;cursor:pointer;font-size:18px}
+.alert{color:#ff6b6b;font-weight:bold}
+.shake{animation:shake .4s infinite}
+@keyframes shake{
+0%{transform:translate(2px,1px)}25%{transform:translate(-2px,-1px)}
+50%{transform:translate(3px,-2px)}75%{transform:translate(-3px,2px)}
+100%{transform:translate(1px,-1px)}
+}
+.chappal{font-size:120px;animation:fly 2s linear forwards}
+@keyframes fly{
+0%{transform:translateX(-500px) rotate(0deg) scale(.5)}
+100%{transform:translateX(500px) rotate(1080deg) scale(2)}
+}
+</style>
+</head>
+<body>
+
+<div class="card" id="app">
+<h1>🎖️ OPERATION: MAMA 🎖️</h1>
+<p>TOP SECRET MILITARY DATABASE</p>
+<p>Searching for strongest human on Earth...</p>
+<p>❌ Navy Seals</p>
+<p>❌ Delta Force</p>
+<p>❌ Avengers</p>
+<p>❌ John Wick</p>
+<button onclick="target()">BEGIN SCAN</button>
+</div>
+
+<script>
+function target(){
+app.innerHTML=`
+<h1>TARGET IDENTIFIED</h1>
+<p><b>Codename:</b> MAMA</p>
+<p><b>Threat Level:</b> EXTREME</p>
+<p>✅ Detects hunger instantly</p>
+<p>✅ Finds missing objects</p>
+<p>✅ Knows when you're lying</p>
+<p>✅ Hears snack packets from another room</p>
+<br>
+<p class="alert">⚠️ UNAUTHORIZED ATTITUDE DETECTED ⚠️</p>
+<button onclick="attack()">CONTINUE</button>`;
+}
+
+function attack(){
+document.body.classList.add("shake");
+app.innerHTML=`
+<h1 class="alert">🩴 INCOMING CHAPPAL 🩴</h1>
+<div class="chappal">🩴</div>`;
+
+setTimeout(()=>{
+app.innerHTML=`
+<h1>💥 TARGET HAS ENGAGED 💥</h1>
+<p>SURVIVAL CHANCE: 0.01%</p>
+<p>REPAIRING SCREEN...</p>
+<h2>██████████ 100%</h2>
+<p>The screen has been repaired.</p>
+<p><b>Your dignity has not.</b></p>
+<button onclick="briefing()">ACCEPT MISSION</button>`;
+document.body.classList.remove("shake");
+},2500);
+}
+
+function briefing(){
+app.innerHTML=`
+<h1>MISSION BRIEFING</h1>
+<p>Soldier, you have witnessed the ultimate weapon.</p>
+<p>Proceed with caution.</p>
+<button onclick="q1()">START TEST</button>`;
+}
+
+function q1(){
+app.innerHTML=`
+<h1>QUESTION 1</h1>
+<p>Mama asks: "Did you eat?"</p>
+<button onclick="q2()">Yes</button>
+<button onclick="q2()">No</button>
+<button onclick="q2()">I Forgot</button>
+<button onclick="q2()">I'm Eating Now</button>`;
+}
+
+function q2(){
+app.innerHTML=`
+<h1>INCORRECT.</h1>
+<p>She already knows.</p>
+<button onclick="q22()">Continue</button>`;
+}
+
+function q22(){
+app.innerHTML=`
+<h1>QUESTION 2</h1>
+<p>You lost your phone, charger and wallet.</p>
+<p>Who do you call?</p>
+<button onclick="q3()">FBI</button>
+<button onclick="q3()">Military</button>
+<button onclick="q3()">NASA</button>
+<button onclick="q3()">Mama</button>`;
+}
+
+function q3(){
+app.innerHTML=`
+<h1>QUESTION 3</h1>
+<p>Who is the strongest?</p>
+<button onclick="end()">Superman</button>
+<button onclick="end()">Batman</button>
+<button onclick="end()">John Wick</button>
+<button onclick="end()">Mama</button>`;
+}
+
+function end(){
+app.innerHTML=`
+<h1>🎖️ MISSION COMPLETE 🎖️</h1>
+<h2>BEST MOM FOUND ❤️</h2>
+<p>🏅 Best Chef</p>
+<p>🏅 Best Problem Solver</p>
+<p>🏅 Infinite Patience Medal</p>
+<p>🏅 Guardian Of Snacks</p>
+<p>🏅 Supreme Chappal Commander</p>
+<hr>
+<p>After extensive military testing,</p>
+<p><b>we have concluded that Mama is overpowered.</b></p>
+<p>❤️</p>`;
+}
+</script>
+
+</body>
+</html>
